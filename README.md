@@ -1,12 +1,22 @@
 ## - Aiden Wood
-    - 12+ years industry experience working in IT, Marketing and Design. I specialising in high-performance website design. 
-    - Cert IV in Mutlimedia Design (2011)
-    - Bachelor of Interactive Entertainment (Software Development) - 2016
-    - Bach. of Business (Event Management) / Bach. of Design (Renewable Design Structures) - 2020
+##### 15+ years design and dev experience. Where Code, Marketing and Design intersect is my brain. 
+I specialising in high-performance website design using Astro JS and a barebones React and Next approach.
+    
+#### Cert IV. in Multimedia Design - HalfBrick Studios and Intouch Multimedia
 
-### aidxn.com/
+#### Bach. of Interactive Entertainment - Queensland University of Technology, Honors
+##### (major, Software Development) - 2016
 
-### 📫 hi@aidxn.com
+#### Bach. of Business and Bach. of Design - Griffith University
+##### (major, Event Management) 
+####  (major, Renewable Design Structures) - 2020
+
+#### Currently: Senior of Marketing and Software Development, for 11X, Gold Coast.
+#### Previous: Business Development Manager and Web Development, for Ball Realty, Gold Coast.
+#### Previous: Lead Marketing and Web Development, for HideAway Soap Co, Gold Coast.
+
+
+### 🌐 aidxn.com/   &  📫 hi@aidxn.com
 
 <!---
 aidenwood/aidenwood is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
