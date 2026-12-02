@@ -11,15 +11,19 @@ I specialise in high-performance website design using Astro, and a barebones Rea
 
 ### Work
 
+<p>
 <img alt="Currently — Senior of Marketing and Software Development, 11X, Gold Coast" height="auto" src="https://raw.githubusercontent.com/aidenwood/aidenwood/main/assets/role-current.svg" width="268">
 <img alt="Previously — Business Development Manager and Web Development, Ball Realty, Gold Coast" height="auto" src="https://raw.githubusercontent.com/aidenwood/aidenwood/main/assets/role-ball-realty.svg" width="268">
 <img alt="Previously — Lead Marketing and Web Development, HideAway Soap Co, Gold Coast" height="auto" src="https://raw.githubusercontent.com/aidenwood/aidenwood/main/assets/role-hideaway.svg" width="268">
+</p>
 
 ### Education
 
+<p>
 <img alt="Bachelor of Business and Bachelor of Design, Griffith University, 2020" height="auto" src="https://raw.githubusercontent.com/aidenwood/aidenwood/main/assets/edu-griffith.svg" width="268">
 <img alt="Bachelor of Interactive Entertainment with Honours, Queensland University of Technology, 2016" height="auto" src="https://raw.githubusercontent.com/aidenwood/aidenwood/main/assets/edu-qut.svg" width="268">
 <img alt="Certificate IV in Multimedia Design, Halfbrick Studios and Intouch Multimedia" height="auto" src="https://raw.githubusercontent.com/aidenwood/aidenwood/main/assets/edu-cert-iv.svg" width="268">
+</p>
 
 ### 🌐 [aidxn.com](https://aidxn.com) &nbsp;·&nbsp; 📫 hi@aidxn.com
 
